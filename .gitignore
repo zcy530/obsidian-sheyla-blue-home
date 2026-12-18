@@ -1,0 +1,7 @@
+.DS_Store
+data.json
+assets/audio/*.mp3
+assets/audio/*.m4a
+assets/photos/*.webp
+assets/photos/*.jpg
+assets/photos/*.png

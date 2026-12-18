@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" fill="none" role="img" aria-labelledby="pearl-title">
+  <title id="pearl-title">浅蓝珠光银色泡泡星星手账贴纸</title>
+  <defs>
+    <path id="pearl-shape" d="M139 43C143 30 157 30 162 43C170 60 176 80 185 95C188 100 194 103 201 104C219 106 240 107 254 111C268 114 272 127 261 137C248 149 231 160 221 172C216 178 214 184 215 191C217 209 222 229 222 244C223 258 211 266 199 259C183 251 166 239 154 234C151 232 148 232 145 234C130 240 113 252 99 259C86 266 75 258 76 244C77 229 83 209 85 191C86 184 83 178 78 172C66 159 50 149 38 137C28 127 32 114 46 111C61 107 81 106 99 104C106 103 112 100 115 95C124 78 132 58 139 43Z"/>
+    <linearGradient id="pearl-body" x1="67" y1="70" x2="225" y2="249" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".18" stop-color="#E4EDF8"/><stop offset=".35" stop-color="#D1DDF0"/><stop offset=".5" stop-color="#F5F2FA"/><stop offset=".68" stop-color="#D1E4F2"/><stop offset=".84" stop-color="#BBCADB"/><stop offset="1" stop-color="#F7FBFF"/></linearGradient>
+    <radialGradient id="pearl-pink" cx="0" cy="0" r="1" gradientTransform="translate(172 118) rotate(112) scale(72 109)" gradientUnits="userSpaceOnUse"><stop stop-color="#FBE9F9" stop-opacity=".7"/><stop offset="1" stop-color="#FBE9F9" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pearl-blue" cx="0" cy="0" r="1" gradientTransform="translate(103 162) rotate(56) scale(95 63)" gradientUnits="userSpaceOnUse"><stop stop-color="#BDE9FC" stop-opacity=".66"/><stop offset="1" stop-color="#D1F4FC" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pearl-rim" x1="109" y1="58" x2="191" y2="264" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".52" stop-color="#F1F8FF"/><stop offset="1" stop-color="#D8E9F5"/></linearGradient>
+    <filter id="pearl-shadow" x="10" y="13" width="284" height="279" filterUnits="userSpaceOnUse"><feDropShadow dx="1" dy="5" stdDeviation="4" flood-color="#8298B2" flood-opacity=".25"/></filter>
+    <filter id="pearl-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.3"/></filter>
+    <clipPath id="pearl-clip"><use href="#pearl-shape"/></clipPath>
+  </defs>
+  <g filter="url(#pearl-shadow)"><use href="#pearl-shape" fill="white" stroke="white" stroke-width="15" stroke-linejoin="round"/><use href="#pearl-shape" fill="url(#pearl-body)" stroke="url(#pearl-rim)" stroke-width="2"/></g>
+  <g clip-path="url(#pearl-clip)">
+    <use href="#pearl-shape" fill="url(#pearl-pink)"/><use href="#pearl-shape" fill="url(#pearl-blue)"/>
+    <path d="M49 124C70 116 97 121 111 110C125 98 135 66 148 47" stroke="white" stroke-opacity=".95" stroke-width="8" stroke-linecap="round" filter="url(#pearl-soft)"/>
+    <path d="M213 184C214 204 222 241 210 248C202 250 180 233 169 229" stroke="#A3B6D3" stroke-opacity=".48" stroke-width="8" stroke-linecap="round" filter="url(#pearl-soft)"/>
+    <path d="M96 192C92 210 84 238 91 246" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="6" stroke-linecap="round" filter="url(#pearl-soft)"/>
+    <ellipse cx="142" cy="83" rx="7" ry="21" transform="rotate(21 142 83)" fill="white" fill-opacity=".72" filter="url(#pearl-soft)"/>
+    <path d="M207 125C219 121 233 122 242 125" stroke="#FFFFFF" stroke-opacity=".84" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

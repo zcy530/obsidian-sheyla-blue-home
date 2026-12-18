@@ -1,0 +1,9 @@
+{
+  "id": "sheyla-blue-home",
+  "name": "Sheyla Blue Home",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "NewJeans 冰蓝手帐风格 Obsidian 首页工作台插件：全库内容搜索、GitHub 风格笔记修改热力图、真实 MP3 播放器、日历、To-Do List 与周习惯打卡。",
+  "author": "Sheyla",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 460">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2f7ff"/><stop offset="100%" stop-color="#c9defe"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="460" rx="16" fill="url(#pbg)"/>
+  <path d="M180 140l14 34 34 14-34 14-14 34-14-34-34-14 34-14z" fill="#ffffff" opacity="0.9"/>
+  <text x="180" y="295" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="20" font-weight="700" fill="#3c557d">Your Photo Here</text>
+  <text x="180" y="324" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="13" fill="#607daa">Settings → Portrait Photo</text>
+</svg>

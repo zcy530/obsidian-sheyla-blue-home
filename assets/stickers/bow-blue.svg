@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" fill="none" role="img" aria-labelledby="ribbon-title">
+  <title id="ribbon-title">浅蓝丝缎蝴蝶结手账贴纸</title>
+  <defs>
+    <linearGradient id="ribbon-left" x1="45" y1="81" x2="136" y2="166" gradientUnits="userSpaceOnUse"><stop stop-color="#D7F3FF"/><stop offset=".23" stop-color="#A4D8F7"/><stop offset=".48" stop-color="#DDF4FF"/><stop offset=".74" stop-color="#8BBCE4"/><stop offset="1" stop-color="#679ED2"/></linearGradient>
+    <linearGradient id="ribbon-right" x1="172" y1="153" x2="249" y2="75" gradientUnits="userSpaceOnUse"><stop stop-color="#7AAED9"/><stop offset=".38" stop-color="#C8EAFE"/><stop offset=".65" stop-color="#99C9ED"/><stop offset="1" stop-color="#E3F6FF"/></linearGradient>
+    <linearGradient id="ribbon-tail-left" x1="72" y1="175" x2="106" y2="198" gradientUnits="userSpaceOnUse"><stop stop-color="#B5E1FA"/><stop offset=".42" stop-color="#D7EFFF"/><stop offset=".71" stop-color="#A1CAE9"/><stop offset="1" stop-color="#7EAED7"/></linearGradient>
+    <linearGradient id="ribbon-tail-right" x1="183" y1="195" x2="222" y2="174" gradientUnits="userSpaceOnUse"><stop stop-color="#83B4DE"/><stop offset=".32" stop-color="#CBEAFE"/><stop offset=".58" stop-color="#E4F6FF"/><stop offset="1" stop-color="#99C7E9"/></linearGradient>
+    <linearGradient id="ribbon-knot" x1="132" y1="131" x2="165" y2="158" gradientUnits="userSpaceOnUse"><stop stop-color="#C9EEFF"/><stop offset=".32" stop-color="#E0F5FF"/><stop offset=".66" stop-color="#96C8EC"/><stop offset="1" stop-color="#6B9FCB"/></linearGradient>
+    <filter id="ribbon-shadow" x="9" y="49" width="282" height="222" filterUnits="userSpaceOnUse"><feDropShadow dx="1" dy="5" stdDeviation="3.7" flood-color="#7293B5" flood-opacity=".23"/></filter>
+    <filter id="ribbon-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.3"/></filter>
+    <path id="ribbon-left-loop" d="M143 135C124 106 97 79 66 73C43 68 28 77 32 98C36 123 62 149 87 158C111 169 130 157 145 147L143 135Z"/>
+    <path id="ribbon-right-loop" d="M154 138C177 108 203 79 231 77C254 74 274 89 268 109C261 134 235 156 211 162C188 169 171 155 155 148L154 138Z"/>
+    <path id="ribbon-left-tail" d="M138 144C125 158 116 177 108 196C98 218 81 234 62 247L60 220L35 215C63 195 86 167 105 143C114 133 128 135 138 144Z"/>
+    <path id="ribbon-right-tail" d="M155 145C159 174 178 215 207 248L219 219L245 225C225 194 204 164 180 144C171 135 161 137 155 145Z"/>
+  </defs>
+  <g filter="url(#ribbon-shadow)" stroke="white" stroke-width="11" stroke-linejoin="round">
+    <use href="#ribbon-left-tail" fill="white"/><use href="#ribbon-right-tail" fill="white"/><use href="#ribbon-left-loop" fill="white"/><use href="#ribbon-right-loop" fill="white"/>
+    <path d="M134 128C143 123 158 124 166 131C169 138 169 151 164 158C154 164 140 163 133 157C129 147 129 136 134 128Z" fill="white"/>
+  </g>
+  <use href="#ribbon-left-tail" fill="url(#ribbon-tail-left)" stroke="#9CC7E6" stroke-width=".7"/>
+  <use href="#ribbon-right-tail" fill="url(#ribbon-tail-right)" stroke="#9CC7E6" stroke-width=".7"/>
+  <path d="M123 150C108 177 89 214 65 236" stroke="#F0FAFF" stroke-opacity=".9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M167 153C181 180 199 207 211 229" stroke="#F4FBFF" stroke-opacity=".85" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M91 198C84 211 72 221 63 227M183 184C194 200 206 215 214 222" stroke="#719ECA" stroke-opacity=".4" stroke-width="1.2" stroke-linecap="round"/>
+  <use href="#ribbon-left-loop" fill="url(#ribbon-left)" stroke="#B4D9ED" stroke-width=".8"/>
+  <use href="#ribbon-right-loop" fill="url(#ribbon-right)" stroke="#B4D9ED" stroke-width=".8"/>
+  <path d="M139 141C116 128 83 110 51 100C59 121 91 145 117 149C126 151 134 147 139 141Z" fill="#699AC5" fill-opacity=".23"/>
+  <path d="M163 142C183 128 218 111 250 102C239 124 213 145 186 152C176 153 169 147 163 142Z" fill="#6C9CC6" fill-opacity=".2"/>
+  <path d="M44 89C68 83 102 102 129 128" stroke="#F3FCFF" stroke-opacity=".95" stroke-width="4" stroke-linecap="round" filter="url(#ribbon-soft)"/>
+  <path d="M48 121C69 141 95 154 114 151" stroke="#D9F3FF" stroke-opacity=".83" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M172 130C195 106 230 88 254 94" stroke="#F6FCFF" stroke-opacity=".86" stroke-width="4.1" stroke-linecap="round" filter="url(#ribbon-soft)"/>
+  <path d="M192 157C217 151 239 136 253 119" stroke="#DDF4FF" stroke-opacity=".76" stroke-width="2" stroke-linecap="round"/>
+  <path d="M56 91C81 97 103 111 122 128M59 95C81 102 99 114 115 127M225 95C205 102 188 116 179 124M238 103C216 110 196 123 183 134" stroke="#EAF8FF" stroke-opacity=".38" stroke-width=".75" stroke-linecap="round"/>
+  <path d="M134 128C143 123 158 124 166 131C169 138 169 151 164 158C154 164 140 163 133 157C129 147 129 136 134 128Z" fill="url(#ribbon-knot)" stroke="#9BC8E8" stroke-width=".8"/>
+  <path d="M139 130C136 137 136 149 140 155" stroke="#EFFAFF" stroke-opacity=".9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M160 132C163 139 163 149 159 156" stroke="#78A7D1" stroke-opacity=".6" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
